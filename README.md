@@ -8,7 +8,7 @@ Hong Hong, Feiyu Liao, [Haitao Wang](https://scholar.google.com/citations?user=U
 
 Sun Yat-sen University &nbsp;·&nbsp; \*Corresponding author
 
-<!-- [Project page]() · [Paper]() · [Video]() -->
+[Project page](https://honghongres.github.io/ic2/) · [Paper](https://arxiv.org/abs/2612.38689) · [Video](https://honghongres.github.io/ic2/#video)
 
 <img src="assets/demo.webp" alt="IC² flying to a goal image in simulation" width="100%">
 
@@ -94,7 +94,7 @@ simulator sessions, so the numbers vary between runs.
 @article{hong2026ic2,
   title   = {{IC}$^2$: Imagine--Compare--Correct Planning with World Models for Aerial Image-Goal Navigation},
   author  = {Hong, Hong and Liao, Feiyu and Wang, Haitao and Zou, Guowei and Qian, Yukun and Wu, Hejun},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.38689},
   year    = {2026}
 }
 ```
